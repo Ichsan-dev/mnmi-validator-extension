@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Validasi Docx",
+  "version": "1.0.0",
+  "description": "Automation Validation Document",
+
+  "content_scripts": [
+    {
+      "matches": ["https://dev.mnmi.top/*", "https://mnmi.net/*"],
+      "js": [
+        "js/state.js",
+        "js/config.js",
+        "js/utils.js",
+        "js/progress.js",
+        "js/panel.js",
+        "js/events.js",
+        "js/automation.js",
+        "js/app.js",
+        "content.js"
+      ],
+      "css": ["style.css"]
+    }
+  ]
+}
